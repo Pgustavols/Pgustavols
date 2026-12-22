@@ -7,6 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=ED8B00&center=true&vCenter=true&width=520&lines=Java+Backend+Developer+em+forma%C3%A7%C3%A3o;Spring+Boot+%7C+Kafka+%7C+Docker+%7C+Kubernetes;Interesse+em+fintechs+e+pagamentos" alt="Typing SVG" />
 
 </div>
+<br>
 
 ☕ Sou estudante na **FATEC** e desenvolvedor **backend em formação**. Meu foco é **Java + Spring Boot** e arquitetura de microsserviços. Tenho interesse no setor **financeiro e de pagamentos** e busco uma oportunidade de estágio para evoluir em um time de verdade, construindo sistemas consistentes e escaláveis.
 
