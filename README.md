@@ -4,6 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-lisboa-8935161b5/)
 [![GitHub](https://img.shields.io/badge/GitHub-Pgustavols-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pgustavols)
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=ED8B00&center=true&vCenter=true&width=520&lines=Java+Backend+Developer+em+forma%C3%A7%C3%A3o;Spring+Boot+%7C+Kafka+%7C+Docker+%7C+Kubernetes;Interesse+em+fintechs+e+pagamentos" alt="Typing SVG" />
 
 </div>
